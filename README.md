@@ -2,7 +2,7 @@
 
 Jogo educativo gratuito para estudantes do ensino fundamental, médio e da graduação. Você é analista ambiental e procura desmatamento em imagens de sensoriamento remoto.
 
-**Jogar:** https://murilohenderson.github.io/monitoramento-da-floresta/
+**Jogar:** https://[murilohenderson.github.io/sentinela-da-floresta/](https://murilohenderson.github.io/sentinela-da-floresta/)
 
 Todo o cenário, os satélites, as instituições e os dados do jogo são fictícios e simplificados. As imagens são geradas por código e não representam desmatamento real.
 
