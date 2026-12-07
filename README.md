@@ -2,7 +2,7 @@
 
 Jogo educativo gratuito para estudantes do ensino fundamental, médio e da graduação. Você é analista ambiental e procura desmatamento em imagens de satélite antes que a área vire pasto. O jogo acompanha, de forma simplificada, a história do PRODES, o programa do INPE que mede o desmatamento no Brasil.
 
-**Jogar:** [https://murilohenderson.github.io/monitoramento-da-floresta/](https://murilohenderson.github.io/sentinela-da-floresta/)
+**Jogar:** https://murilohenderson.github.io/monitoramento-da-floresta/
 
 O cenário, os satélites, as empresas e os números do jogo são fictícios e simplificados. As imagens são geradas por código e não mostram desmatamento real.
 
@@ -54,6 +54,8 @@ O mapa cresce seguindo a história real do monitoramento. Cada etapa abre com um
 | 60 | Novos biomas (2022) | Entram a Mata Atlântica, o Pampa e o Pantanal |
 | 85 | PRODES Caatinga (2022) | O mapa mostra o Brasil inteiro |
 | 115 | Hoje: classificação | O INPE libera o Satélite Onça (10 m) e você passa a dizer o tipo de cada desmatamento |
+
+Na vida real, Mata Atlântica, Pampa, Pantanal e Caatinga entraram juntos no PRODES em 2022. O jogo separa a Caatinga em outra etapa só para liberar a dificuldade aos poucos.
 
 Se houver um evento climático no dia de uma expansão, ela acontece quando o evento terminar.
 
