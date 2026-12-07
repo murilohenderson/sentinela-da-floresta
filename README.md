@@ -2,7 +2,7 @@
 
 Jogo educativo gratuito para estudantes do ensino fundamental, médio e da graduação. Você é analista ambiental e procura desmatamento em imagens de satélite antes que a área vire pasto. O jogo acompanha, de forma simplificada, a história do PRODES, o programa do INPE que mede o desmatamento no Brasil.
 
-**Jogar:** [https://murilohenderson.github.io/monitoramento-da-floresta/](https://murilohenderson.github.io/sentinela-da-floresta/)
+**Jogar:** https://murilohenderson.github.io/monitoramento-da-floresta/
 
 O cenário, os satélites, as empresas e os números do jogo são fictícios e simplificados. As imagens são geradas por código e não mostram desmatamento real.
 
@@ -45,15 +45,15 @@ Longe da cadeira, E, T e G não funcionam: volte para a sua mesa.
 
 ## Etapas do PRODES
 
-O mapa cresce seguindo a história real do monitoramento. Cada etapa abre com uma pequena animação.
+O mapa cresce seguindo a história real do monitoramento. Cada etapa abre com uma pequena animação. As áreas liberadas seguem os limites aproximados dos biomas (IBGE), e não dos estados: Mato Grosso, por exemplo, tem parte na Amazônia, parte no Cerrado e parte no Pantanal.
 
 | Dia | Etapa | O que muda |
 |---|---|---|
-| 1 | PRODES Amazônia (1988) | Só a Amazônia Legal |
-| 30 | PRODES Cerrado (2018) | Entram GO, DF, MS e MG |
+| 1 | PRODES Amazônia (1988) | Só o bioma Amazônia |
+| 30 | PRODES Cerrado (2018) | Entra o Cerrado |
 | 60 | Novos biomas (2022) | Entram a Mata Atlântica, o Pampa e o Pantanal |
 | 85 | PRODES Caatinga (2022) | O mapa mostra o Brasil inteiro |
-| 115 | Hoje: classificação | O INPE libera o Satélite Onça (10 m) e você passa a dizer o tipo de cada desmatamento |
+| 115 | Hoje: classificação | O INPE libera o CBERS-4A (CBERS-4A, 2 m) e você passa a dizer o tipo de cada desmatamento |
 
 Na vida real, Mata Atlântica, Pampa, Pantanal e Caatinga entraram juntos no PRODES em 2022. O jogo separa a Caatinga em outra etapa só para liberar a dificuldade aos poucos.
 
@@ -72,9 +72,10 @@ Cada bioma tem cores próprias. No Cerrado, na Caatinga e no Pampa, a vegetaçã
 | Pistas | Todo desmatamento tem pista. O quadrado cresce a cada 17 dias: 3×3, 4×4, 5×5 e, no máximo, 6×6 |
 | Áreas ao mesmo tempo | No máximo 6 pistas e 8 áreas (só passa de 6 quando duas áreas caem na mesma pista) |
 | Mapa limpo | Após 2 segundos surgem de 1 a 4 áreas novas: 4 sem erros desde a última leva; cada alarme falso tira 1 |
+| Ritmo | Quem acha as áreas muito rápido recebe mais alertas e mais áreas ao mesmo tempo (até 14 áreas e 9 pistas); ao ficar mais devagar, o jogo volta ao normal |
 | Detecção | 200 créditos menos 5 por dia de idade da área (mínimo 30) |
 | Alarme falso | −15 créditos |
-| Classificação correta (Onça) | +80 créditos |
+| Classificação correta | +80 créditos |
 | Pergunta de ficha | +20 créditos, uma vez por ficha |
 
 ### Prazo para perder uma área
@@ -91,16 +92,20 @@ No El Niño, o prazo das áreas novas é 3 dias menor.
 
 ## Leitura das imagens
 
-| Satélite | Imagem | Desmatamento |
-|---|---|---|
-| Jabuti (inicial) | Pixels grandes (borrado) | Vermelho: destaque do sistema, não é a cor real |
-| Arara | Pixels médios | Vermelho, com contorno melhor |
-| Gavião | Um pixel por quadradinho | Marrom de solo exposto, cor natural |
-| Onça (10 m) | Com textura | Cor natural; permite classificar |
+A imagem aberta é um recorte de cerca de 3 km × 3 km. Os satélites são inspirados em satélites reais e cada um vê esse recorte na sua resolução (os desenhos são simplificados, mas as proporções são coerentes):
+
+| No jogo | Satélite real | Resolução | Pixels no recorte | Desmatamento |
+|---|---|---|---|---|
+| MODIS (inicial) | MODIS (NASA) | 250 m | 12 × 12 | Vermelho: destaque do sistema |
+| Amazonia-1 | Amazonia-1 (INPE) | 60 m | 50 × 50 | Vermelho, com contorno melhor |
+| Landsat | Landsat 8/9 (NASA/USGS) | 30 m | 100 × 100 | Solo exposto, cor natural; estradas visíveis |
+| CBERS-4A | CBERS-4A, câmera WPM (INPE/China) | 2 m | detalhe total | Cor natural; permite classificar |
+
+Queimadas aparecem em tom escuro arroxeado, como nas imagens reais.
 
 Nos dois primeiros satélites, vermelho fraco indica que só parte do pixel foi derrubada. Lavoura colhida (bordas retas), rio (faixa comprida e cheia de curvas), cidade, pasto antigo e cicatriz de queimada antiga geram alarme falso.
 
-Com o Satélite Onça, depois de confirmar uma área, escolha o tipo: **corte raso**, **mineração**, **corte seletivo** ou **queimada recente**.
+Com o Satélite CBERS-4A, depois de confirmar uma área, escolha o tipo: **corte raso**, **mineração**, **corte seletivo** ou **queimada recente**.
 
 ## Telefone
 
@@ -111,14 +116,14 @@ Os números estão na agenda amarela, à esquerda do teclado. O telefone vermelh
 | 011 | Recrutamento | Estagiário: marca área 2×2 a cada 15 dias | 600 | 2 |
 | 011 | Recrutamento | Analista: marca área 2×1 a cada 20 dias | 1700 | 4 |
 | 011 | Recrutamento | Especialista: marca o quadradinho exato a cada 30 dias | 3000 | 6 |
-| 022 | Instituto Internacional de Observação do Espaço | Satélite Arara | 900 | 3 |
+| 022 | Instituto Internacional de Observação do Espaço | Amazonia-1 | 900 | 3 |
 | 022 | Instituto Internacional de Observação do Espaço | Visão Ampla 2×1 (2 quadrados por imagem) | 900 | 3 |
 | 022 | Instituto Internacional de Observação do Espaço | Visão Ampla 2×2 (4 quadrados por imagem) | 1700 | 4 |
-| 033 | Agência Suprema de Satélites Orbitais | Satélite Gavião | 2400 | 5 |
+| 033 | Agência Suprema de Satélites Orbitais | Landsat | 2400 | 5 |
 | 044 | Central Mundial de Radares | Radar Morcego | 1100 | 3 |
 | 044 | Central Mundial de Radares | Radar Coruja | 2200 | 5 |
 
-O Satélite Onça não se compra: é liberado na etapa final. A Visão Ampla cobre uma área maior, mas tudo aparece menor; um botão no painel alterna entre 1 e vários quadrados.
+O CBERS-4A não se compra: é liberado na etapa final. A Visão Ampla cobre uma área maior, mas tudo aparece menor; um botão no painel alterna entre 1 e vários quadrados.
 
 ## Clima
 
@@ -136,19 +141,21 @@ Durante o El Niño, surgem alertas mais rápido, as manchas crescem mais depress
 
 ### Nebulosidade extrema
 
-Fora do El Niño também passam frentes de nuvens, de 28 a 42 dias. Elas andam pelo mapa e mudam de forma: às vezes em linha, às vezes se dividindo em duas, às vezes se espalhando. Onde há nuvem não dá para confirmar nada. Os radares Morcego e Coruja enxergam através de parte delas.
+Fora do El Niño também passam frentes de nuvens, de 28 a 42 dias. Elas andam pelo mapa e mudam de forma: às vezes em linha, às vezes se dividindo em duas, às vezes se espalhando. Elas só aparecem sobre a parte do mapa já liberada. Onde há nuvem não dá para confirmar nada. Os radares Morcego e Coruja enxergam através de parte delas.
 
-## Troféus
+## Fechamento do ano e troféus
 
-No fim de cada etapa você recebe um troféu pelo que fez nela, com a explicação do resultado.
+Cada vez que o PRODES se expande para novos biomas (dias 30, 60 e 85), fecha o "ano" da etapa anterior. Aparece um relatório com as áreas alertadas, os km² alertados, os alarmes falsos, as áreas e os km² desmatados sem alerta e as queimadas. É nesse momento que você ganha o troféu da etapa.
 
 | Troféu | Exemplo | Critério na etapa |
 |---|---|---|
-| Ouro | "domina o PRODES Amazônia" | 3 ou mais áreas achadas, 80% de acerto e nenhuma perdida |
+| Ouro | "domina o PRODES Amazônia" | 3 ou mais áreas alertadas, 80% de acerto e nenhuma perdida |
 | Prata | "avançado no PRODES Cerrado" | 2 ou mais áreas, 60% de acerto e no máximo 1 perdida |
-| Bronze | "concluiu o PRODES Caatinga" | Pelo menos 1 área achada |
+| Bronze | "concluiu o PRODES Novos biomas" | Pelo menos 1 área alertada |
 
-Acerto = áreas achadas ÷ (áreas achadas + alarmes falsos). Se a etapa terminar durante um evento climático, o troféu aparece quando o evento acabar. Os melhores troféus ficam na prateleira da estante, na sala, mesmo entre partidas.
+Acerto = áreas alertadas ÷ (áreas alertadas + alarmes falsos). São três troféus: PRODES Amazônia, PRODES Cerrado e Novos biomas. Os melhores ficam na prateleira da estante, na sala, mesmo entre partidas.
+
+Ao vencer o jogo, aparece o relatório final: cada etapa conquistada acende no mapa, uma de cada vez (Amazônia, Cerrado, Novos biomas e Caatinga), com seus números e medalhas. No fim vem o **Troféu Sentinela da Floresta**, o troféu máximo, com as estatísticas da partida inteira. Ele também fica na estante.
 
 ## Caderno e fichas
 
@@ -184,3 +191,6 @@ O progresso e os troféus são salvos no próprio navegador (`localStorage`). Li
 **Em desenvolvimento pelos PIBICs:** Murilo Henderson Costa, Kaio Ângelo Lima de Melo e Antônio Leandro Dos Santos Freitas.
 
 Todos os direitos reservados, exceto componentes de terceiros listados em [CREDITOS.md](CREDITOS.md).
+
+## Cenas educativas
+Na primeira vez que cada tipo de desmatamento (corte raso, corte seletivo, queimada, mineração) é confirmado com o CBERS-4A, e na primeira vez que aparece cada projeto do INPE (DETER na primeira confirmação, PRODES e TerraClass no primeiro fechamento de ano, Programa Queimadas no primeiro El Niño), passa uma cena curta e depois a ficha com pergunta. O fechamento do ano mostra o antes e depois de uma área perdida.
