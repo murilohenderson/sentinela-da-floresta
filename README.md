@@ -2,7 +2,7 @@
 
 Jogo educativo gratuito para estudantes do ensino fundamental, médio e da graduação. Você é analista ambiental e procura desmatamento em imagens de satélite antes que a área vire pasto. O jogo acompanha, de forma simplificada, a história do PRODES, o programa do INPE que mede o desmatamento no Brasil.
 
-**Jogar:** https://murilohenderson.github.io/monitoramento-da-floresta/
+**Jogar:** [https://murilohenderson.github.io/monitoramento-da-floresta/](https://murilohenderson.github.io/sentinela-da-floresta/)
 
 O cenário, os satélites, as empresas e os números do jogo são fictícios e simplificados. As imagens são geradas por código e não mostram desmatamento real.
 
