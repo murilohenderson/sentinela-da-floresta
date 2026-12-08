@@ -2,7 +2,7 @@
 
 Jogo educativo gratuito para estudantes do ensino fundamental, médio e da graduação. Você é analista ambiental e procura desmatamento em imagens de satélite antes que a área vire pasto. O jogo acompanha, de forma simplificada, a história do PRODES, o programa do INPE que mede o desmatamento no Brasil.
 
-**Jogar:** https://murilohenderson.github.io/sentinela-da-floresta/
+**Jogar:** [https://murilohenderson.github.io/sentinela-da-floresta/](https://murilohenderson.github.io/sentinela-da-floresta/)
 
 Os satélites, radares e projetos do INPE citados são reais; as empresas do telefone, os preços, os prazos e os números da partida são fictícios e simplificados. As imagens são geradas por código e não mostram desmatamento real.
 
